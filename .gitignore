@@ -1,0 +1,8 @@
+node_modules/
+dist/
+__pycache__/
+.venv/
+modulos/*/proyecto-*/
+.next/
+*.tsbuildinfo
+.DS_Store
