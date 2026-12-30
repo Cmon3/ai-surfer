@@ -4,7 +4,7 @@ AI Surfer es un curso abierto: el repositorio contiene materiales, notebooks y u
 
 ## Versión mantenida
 
-Solo se mantiene la rama `main`. La etiqueta `archivo/curso-14-semanas` guarda el curso original como archivo histórico y no recibe correcciones.
+Solo se mantiene la rama `main`.
 
 ## Cómo avisar de un problema
 

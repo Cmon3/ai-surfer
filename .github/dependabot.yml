@@ -22,6 +22,10 @@ updates:
       python:
         patterns:
           - "*"
+    ignore:
+      # tokenizers 1.0 quitó el entrenamiento de tokenizers, que es lo que enseña AI5.
+      - dependency-name: tokenizers
+        versions: [">=1"]
 
   - package-ecosystem: github-actions
     directory: /
