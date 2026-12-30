@@ -119,7 +119,7 @@ Detalles útiles:
 - **YAML y números:** escribe `tol: 0.000001`, no `1e-6` (PyYAML lo lee como texto, aunque la web no).
 - Al **ejecutar** se usa un *Web Worker* con un Pyodide compartido por todos los ejercicios de la página; si el código tarda más de `EJERCICIOS_TIMEOUT_S` segundos (bucle infinito) se mata el Worker y se reinicia. Toda la salida se inserta con `textContent`, nunca como HTML.
 - **Progreso:** `localStorage["ejercicios:<CODIGO>"]` guarda por ejercicio si está superado, el último código escrito y las pistas vistas. Todo va envuelto en `try/catch`: sin almacenamiento, funciona igual pero sin recordar.
-- Los tests viajan al navegador (se puede mirar el código fuente): sirven para aprender, no para evaluar con nota. La evaluación formal será en el servidor (fase 2).
+- Los tests viajan al navegador (se puede mirar el código fuente): sirven para aprender, no para evaluar con nota. La evaluación formal será en el servidor.
 
 ### Cómo se verifica un ejercicio nuevo
 
@@ -127,7 +127,7 @@ Detalles útiles:
 2. `npm run verificar:pyodide [-- CARPETA]`: lo mismo dentro de Pyodide, por si las versiones de NumPy/pandas/scikit-learn del navegador difieren de las de tu `.venv`.
 3. Calcula los valores esperados **de forma independiente** (a mano, con otra librería) y no copies la salida de tu propia solución: así lo hicimos con los A/B (contrastado con `statsmodels`) o las consultas SQL (recalculadas con Python puro).
 
-### Actualizar Pyodide (D11)
+### Actualizar Pyodide
 
 1. Elige una versión estable en <https://www.npmjs.com/package/pyodide> con al menos dos semanas de antigüedad.
 2. Cambia `PYODIDE_VERSION` en `src/config.ts` **y** el `devDependency` `pyodide` de `package.json` (exacto, sin `^`): `verificar_ejercicios_pyodide.mjs` falla si no coinciden.

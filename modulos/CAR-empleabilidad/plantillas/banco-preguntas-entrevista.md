@@ -101,7 +101,7 @@ Prepara **5 historias** que cubran: un error tuyo y cómo lo arreglaste · un de
 
 ## 4. Forward Deployed Engineer (FDE)
 
-*Perfil de cara al cliente: ingeniería de IA + full-stack + comunicación (HappyRobot, Galadrim y consultoras en la muestra del plan). Pesa tanto cómo entiendes el problema como el código.*
+*Perfil de cara al cliente: ingeniería de IA + full-stack + comunicación (HappyRobot, Galadrim y consultoras en la muestra de ofertas). Pesa tanto cómo entiendes el problema como el código.*
 
 ### Técnicas
 | Pregunta | Señal de buena respuesta |

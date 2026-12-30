@@ -25,7 +25,7 @@ export function colabUrl(carpeta: string, archivo = "notebook.ipynb"): string {
 export const LISTA_ESPERA_EMAIL = "";
 
 // ─── Motor de ejercicios (Pyodide) ────────────────────────────────────────
-// Versión fijada de Pyodide en cdn.jsdelivr.net (D11). Para actualizarla,
+// Versión fijada de Pyodide en cdn.jsdelivr.net. Para actualizarla,
 // cambia el número y vuelve a ejecutar `verificar_ejercicios` (ver web/README.md):
 // cada versión trae otras versiones de numpy/pandas/scikit-learn.
 // 0.28.3 = Python 3.13. Comprobada en Chrome real (oct. 2026): la 314.0.7 NO carga
